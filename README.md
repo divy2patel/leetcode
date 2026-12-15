@@ -27,12 +27,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/divy2patel/leetcode/tree/master/0011-container-with-most-water) |
+| [0088-merge-sorted-array](https://github.com/divy2patel/leetcode/tree/master/0088-merge-sorted-array) |
 | [0704-binary-search](https://github.com/divy2patel/leetcode/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/divy2patel/leetcode/tree/master/0912-sort-an-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/divy2patel/leetcode/tree/master/0011-container-with-most-water) |
+| [0088-merge-sorted-array](https://github.com/divy2patel/leetcode/tree/master/0088-merge-sorted-array) |
 ## Greedy
 |  |
 | ------- |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/divy2patel/leetcode/tree/master/0088-merge-sorted-array) |
 | [0912-sort-an-array](https://github.com/divy2patel/leetcode/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
