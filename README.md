@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/divy2patel/leetcode/tree/master/0002-add-two-numbers) |
 | [0268-missing-number](https://github.com/divy2patel/leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/divy2patel/leetcode/tree/master/0509-fibonacci-number) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/divy2patel/leetcode/tree/master/2600-k-items-with-the-maximum-sum) |
 ## Recursion
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/divy2patel/leetcode/tree/master/0011-container-with-most-water) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/divy2patel/leetcode/tree/master/2600-k-items-with-the-maximum-sum) |
 ## Stack
 |  |
 | ------- |
