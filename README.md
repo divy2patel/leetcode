@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/divy2patel/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/divy2patel/leetcode/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/divy2patel/leetcode/tree/master/0912-sort-an-array) |
+| [1049-last-stone-weight-ii](https://github.com/divy2patel/leetcode/tree/master/1049-last-stone-weight-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/divy2patel/leetcode/tree/master/0053-maximum-subarray) |
 | [0509-fibonacci-number](https://github.com/divy2patel/leetcode/tree/master/0509-fibonacci-number) |
+| [1049-last-stone-weight-ii](https://github.com/divy2patel/leetcode/tree/master/1049-last-stone-weight-ii) |
 ## Memoization
 |  |
 | ------- |
@@ -119,4 +121,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/divy2patel/leetcode/tree/master/0287-find-the-duplicate-number) |
+## Knapsack Problem
+|  |
+| ------- |
+| [1049-last-stone-weight-ii](https://github.com/divy2patel/leetcode/tree/master/1049-last-stone-weight-ii) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [1049-last-stone-weight-ii](https://github.com/divy2patel/leetcode/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
