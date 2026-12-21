@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/divy2patel/leetcode/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/divy2patel/leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/divy2patel/leetcode/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/divy2patel/leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/divy2patel/leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/divy2patel/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/divy2patel/leetcode/tree/master/0704-binary-search) |
@@ -70,11 +71,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/divy2patel/leetcode/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/divy2patel/leetcode/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/divy2patel/leetcode/tree/master/0912-sort-an-array) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/divy2patel/leetcode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/divy2patel/leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/divy2patel/leetcode/tree/master/0268-missing-number) |
 | [0912-sort-an-array](https://github.com/divy2patel/leetcode/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
@@ -96,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/divy2patel/leetcode/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/divy2patel/leetcode/tree/master/0912-sort-an-array) |
 ## Binary Search
 |  |
@@ -106,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/divy2patel/leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/divy2patel/leetcode/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
@@ -129,4 +134,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1049-last-stone-weight-ii](https://github.com/divy2patel/leetcode/tree/master/1049-last-stone-weight-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/divy2patel/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
