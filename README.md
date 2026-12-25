@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/divy2patel/leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/divy2patel/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/divy2patel/leetcode/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/divy2patel/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0912-sort-an-array](https://github.com/divy2patel/leetcode/tree/master/0912-sort-an-array) |
 | [1049-last-stone-weight-ii](https://github.com/divy2patel/leetcode/tree/master/1049-last-stone-weight-ii) |
 ## Two Pointers
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/divy2patel/leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/divy2patel/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/divy2patel/leetcode/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/divy2patel/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -144,4 +146,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/divy2patel/leetcode/tree/master/0169-majority-element) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/divy2patel/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
